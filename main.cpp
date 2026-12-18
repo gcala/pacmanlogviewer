@@ -10,6 +10,7 @@
 int main(int argc, char *argv[])
 {
     QApplication a(argc, argv);
+    QGuiApplication::setDesktopFileName(QStringLiteral("it.cuteworks.pacmanlogviewer"));
 
     Dialog w;
     w.show();
